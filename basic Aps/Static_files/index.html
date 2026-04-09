@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sliding Login Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="container">
+
+  <!-- Register -->
+  <div class="form-container sign-up">
+    <form>
+      <h1>Create Account</h1>
+      <input type="text" placeholder="Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button>Register</button>
+    </form>
+  </div>
+
+  <!-- Login -->
+  <div class="form-container sign-in">
+    <form>
+      <h1>Sign In</h1>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button>Login</button>
+    </form>
+  </div>
+
+  <!-- Overlay -->
+  <div class="overlay-container">
+    <div class="overlay">
+
+      <!-- LEFT PANEL (Login) -->
+      <div class="overlay-panel left">
+        <img src="imges/img.png" alt="Login Image" class="overlay-img">
+        <button id="login">Login</button>
+      </div>
+
+      <!-- RIGHT PANEL (Register) -->
+      <div class="overlay-panel right">
+        <img src="imges/img.png" alt="Register Image" class="overlay-img">
+        <button id="register">Register</button>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<script>
+  const container = document.getElementById('container');
+  document.getElementById('register').onclick = () => {
+    container.classList.add("active");
+  };
+  document.getElementById('login').onclick = () => {
+    container.classList.remove("active");
+  };
+</script>
+
+</body>
+</html>
